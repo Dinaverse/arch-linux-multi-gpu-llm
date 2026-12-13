@@ -106,3 +106,7 @@ Issues resolved by:
 ## Cross-References
 - **Infrastructure Architecture:** See [sovereign-ai-infrastructure/infrastructure/arch-linux-cluster](../sovereign-ai-infrastructure/infrastructure/arch-linux-cluster)
 - **GPU Monitoring:** See [python-security-analytics](../python-security-analytics) for monitoring scripts.
+
+## License
+
+See [LICENSING.md](LICENSING.md) for the exact scope.
